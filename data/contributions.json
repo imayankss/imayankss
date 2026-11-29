@@ -1,54 +1,19 @@
 {
  "username": "imayankss",
- "generated_at": "2026-11-28T15:29:55Z",
+ "generated_at": "2026-11-29T15:31:44Z",
  "range": {
-  "start": "2025-11-23",
-  "end": "2026-11-28"
+  "start": "2025-11-30",
+  "end": "2026-11-29"
  },
- "total_contributions": 663,
- "active_days": 100,
- "current_streak": 39,
- "longest_streak": 39,
+ "total_contributions": 661,
+ "active_days": 99,
+ "current_streak": 40,
+ "longest_streak": 40,
  "best_day": {
   "date": "2026-09-25",
   "count": 119
  },
  "days": [
-  {
-   "date": "2025-11-23",
-   "count": 0,
-   "level": 0
-  },
-  {
-   "date": "2025-11-24",
-   "count": 0,
-   "level": 0
-  },
-  {
-   "date": "2025-11-25",
-   "count": 0,
-   "level": 0
-  },
-  {
-   "date": "2025-11-26",
-   "count": 0,
-   "level": 0
-  },
-  {
-   "date": "2025-11-27",
-   "count": 2,
-   "level": 1
-  },
-  {
-   "date": "2025-11-28",
-   "count": 1,
-   "level": 1
-  },
-  {
-   "date": "2025-11-29",
-   "count": 0,
-   "level": 0
-  },
   {
    "date": "2025-11-30",
    "count": 0,
@@ -1866,6 +1831,11 @@
   },
   {
    "date": "2026-11-28",
+   "count": 1,
+   "level": 1
+  },
+  {
+   "date": "2026-11-29",
    "count": 0,
    "level": 0
   }
