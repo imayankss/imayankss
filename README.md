@@ -22,7 +22,7 @@
     <td width="430" valign="top"><a href="https://github.com/imayankss/reliability-aware-on-device-summarization"><b>On-device summarization</b></a><br><sub>Evidence-first research on reliability-aware selection and abstention for on-device scientific-paper summarization.</sub></td>
   </tr>
   <tr>
-    <td valign="top"><a href="https://github.com/imayankss/CASA-forecasting"><b>CASA Forecasting</b></a><br><sub>Time-series forecasting and analytics for Current Account / Savings Account trends with ML and statistical models.</sub></td>
+    <td valign="top"><a href="https://github.com/imayankss/Amazon-ML-Challenge-2026"><b>VectorForge</b></a><br><sub>Time-series forecasting and analytics for Current Account / Savings Account trends with ML and statistical models.</sub></td>
     <td valign="top"><a href="https://github.com/imayankss/bank_lead_scoring"><b>Bank Lead Scoring</b></a><br><sub>Retail-banking lead scoring and CLTV on synthetic customer-360 data: dbt ELT, ML models, FastAPI + Streamlit CRM views.</sub></td>
   </tr>
 </table>
